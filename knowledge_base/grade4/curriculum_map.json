@@ -1,0 +1,67 @@
+{
+  "grade": 4,
+  "board": "SCERT Andhra Pradesh",
+  "academic_year": "2024-25",
+  "subjects": {
+    "english": {
+      "book_title": "Blossoms - English Reader",
+      "publisher": "Samagra Shiksha, Government of Andhra Pradesh",
+      "pdf_file": "4_English_Textbook.pdf",
+      "semester": "Full Year",
+      "units": [
+        {"unit": 1, "title": "Three Butterflies",     "month": "June-July",  "pages": "1-15",   "genre": "narrative",    "topics": ["plural forms", "can/may", "punctuation", "capitalization"]},
+        {"unit": 2, "title": "Major Dhyan Chand",     "month": "August",     "pages": "16-27",  "genre": "biography",    "topics": ["irregular plurals", "pronouns", "sports", "celebrations"]},
+        {"unit": 3, "title": "A Trip of Memories",   "month": "September",  "pages": "28-46",  "genre": "narrative",    "topics": ["synonyms", "antonyms", "simple present", "simple past"]},
+        {"unit": 4, "title": "Swami Vivekananda",    "month": "October",    "pages": "47-61",  "genre": "biography",    "topics": ["prepositions of time", "habitual actions", "wh-questions"]},
+        {"unit": 5, "title": "The Magic Fish",        "month": "November",   "pages": "62-74",  "genre": "story",        "topics": ["consequences of greed", "story sequencing", "ing-form"]},
+        {"unit": 6, "title": "The Seed of Truth",    "month": "December",   "pages": "75-87",  "genre": "story",        "topics": ["opposite words", "prefixes", "simple future", "may"]},
+        {"unit": 7, "title": "Birbal Caught the Thief","month": "January",  "pages": "88-101", "genre": "story",        "topics": ["kingdom vocabulary", "past continuous tense", "subject-verb agreement"]},
+        {"unit": 8, "title": "The Tree and the River","month": "February",  "pages": "102-120","genre": "narrative",    "topics": ["nature", "adverbs of place", "letter writing", "Rainbow poem"]}
+      ]
+    },
+    "maths": {
+      "book_title": "Maths Magic (గణితంతో గమ్మత్తు)",
+      "publisher": "Samagra Shiksha, Government of Andhra Pradesh",
+      "pdf_file": "4_Maths_SEM-1_Textbook.pdf",
+      "semester": "Semester 1",
+      "lessons": [
+        {"lesson": 1, "title": "Let's Recall",     "month": "June",      "pages": "2-27",   "topics": ["revision", "number concepts", "basic operations", "shapes"]},
+        {"lesson": 2, "title": "Large Numbers",    "month": "July",      "pages": "28-59",  "topics": ["5-digit numbers", "place value", "comparison", "number names", "expanded form"]},
+        {"lesson": 3, "title": "Addition",         "month": "August",    "pages": "60-81",  "topics": ["addition with carrying", "word problems", "mental maths", "estimation"]},
+        {"lesson": 4, "title": "Subtraction",      "month": "September", "pages": "82-113", "topics": ["subtraction with borrowing", "word problems", "checking subtraction", "estimation"]},
+        {"lesson": 5, "title": "Multiplication",   "month": "October",   "pages": "114-139","topics": ["multiplication tables", "2-digit multiplication", "word problems", "properties"]}
+      ]
+    },
+    "evs": {
+      "book_title": "Our World - Environmental Studies (మన ప్రపంచం)",
+      "publisher": "Samagra Shiksha, Government of Andhra Pradesh",
+      "pdf_file": "4_EVS_SEM-1_TB.pdf",
+      "semester": "Semester 1",
+      "lessons": [
+        {"lesson": 1, "title": "Family",           "month": "June",      "pages": "2-23",   "topics": ["types of family", "family relationships", "family values", "family tree"]},
+        {"lesson": 2, "title": "Green World",      "month": "July",      "pages": "24-39",  "topics": ["plants", "parts of a plant", "types of plants", "photosynthesis basics", "uses of plants"]},
+        {"lesson": 3, "title": "Animals Around Us","month": "July",      "pages": "40-55",  "topics": ["types of animals", "animal habitats", "domestic and wild animals", "animal adaptations"]},
+        {"lesson": 4, "title": "Sense Organs",     "month": "August",    "pages": "56-77",  "topics": ["five senses", "eyes", "ears", "nose", "tongue", "skin", "care of sense organs"]},
+        {"lesson": 5, "title": "Eat Together",     "month": "September", "pages": "78-93",  "topics": ["food and nutrition", "balanced diet", "food groups", "healthy eating habits", "food from plants and animals"]},
+        {"lesson": 6, "title": "Water",            "month": "October",   "pages": "94-109", "topics": ["sources of water", "water cycle", "uses of water", "water conservation", "water pollution"]}
+      ]
+    },
+    "telugu": {
+      "book_title": "తెలుగు తోట - Telugu Vachakam",
+      "publisher": "Samagra Shiksha, Government of Andhra Pradesh",
+      "pdf_file": "4_Telugu_Textbook.pdf",
+      "semester": "Full Year",
+      "lessons": [
+        {"lesson": 1, "title": "గాంధీ మహాత్ముడు (Gandhi Mahatmudu)",       "month": "June-July",  "pages": "1-6",   "type": "గేయం (Song)",     "theme": "మహనీయుల చరిత్ర (Great personalities)"},
+        {"lesson": 2, "title": "గోపాల్ తెలివి (Gopal Telivi)",             "month": "July",       "pages": "7-14",  "type": "కథ (Story)",      "theme": "సమయస్ఫూర్తి (Presence of mind)"},
+        {"lesson": 3, "title": "దేశమును ప్రేమించుమన్నా (Desamunu Preminchumanna)", "month": "August", "pages": "15-26", "type": "గేయం (Song)", "theme": "దేశభక్తి (Patriotism)"},
+        {"lesson": 4, "title": "పరివర్తన (Parivartana)",                   "month": "September",  "pages": "27-36", "type": "కథ (Story)",      "theme": "పిల్లల స్వభావం (Children's nature)"},
+        {"lesson": 5, "title": "సత్యమహిమ (Satyamahima)",                   "month": "October",    "pages": "37-48", "type": "గేయకథ (Story-song)", "theme": "నైతిక విలువలు (Moral values)"},
+        {"lesson": 6, "title": "ముగ్గులో సంక్రాంతి (Muggulo Sankranti)",   "month": "November",   "pages": "49-60", "type": "వ్యాసం (Essay)",  "theme": "సంస్కృతి సంప్రదాయాలు (Culture & traditions)"},
+        {"lesson": 7, "title": "పద్యరత్నాలు (Padyaratnalu)",               "month": "December",   "pages": "61-70", "type": "పద్యం (Poetry)",  "theme": "నైతిక, మానవీయ విలువలు (Ethical & human values)"},
+        {"lesson": 8, "title": "బారిష్టర్ పార్వతీశం (Barrister Parvateesham)", "month": "January", "pages": "71-82", "type": "కథనం (Narration)", "theme": "హాస్యం (Humour)"},
+        {"lesson": 9, "title": "రాజు-కవి (Raju-Kavi)",                     "month": "February",   "pages": "83-94", "type": "పద్యకథ (Story-poem)", "theme": "సామాజిక అంశం (Social theme)"}
+      ]
+    }
+  }
+}
